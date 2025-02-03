@@ -70,7 +70,7 @@ A collection of withdrawal amounts for various family-related actions. Each sett
 - **Default**: `"EN"`
 
 ### `use_crazy_advancement_api`
-- **Description**: Enables the family tree in the advancement tab, you need to install the CrazyAdvancements plugin for your specific minecraft version
+- **Description**: Enables the family tree in the treeAdvancement tab, you need to install the CrazyAdvancements plugin for your specific minecraft version
 - **Default**: `false`
 
 ### `date_format`
